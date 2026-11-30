@@ -1,4 +1,28 @@
 #EXTM3U
+#EXTINF:-1 group-title="bölüm-0" user-agent="Template" referer="Template",TEMPLATE DATE
+https://template.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Template" referer="Template",SSPORT 1 30NOV
+https://css.d6e3ess4e065k2.help//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Template" referer="Template",SSPORT 2 30NOV
+https://css.d6e3ess4e065k2.help//ss2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)" referer="Template",SSPORT 1 30NOV
+https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Dalvik/2.1.0 (Linux; U; Android 13; Samsung F1833B Build/TP1A.280629.015)" referer="Template",SSPORT 2 30NOV
+https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" referer="https://teletv15.top/",SSPORT 1 30NOV
+https://css.d6e3ess4e065k2.help//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" referer="https://teletv15.top/",SSPORT 1 30NOV
+https://css.d6e3ess4e065k2.help//ss2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Template" referer="https://mahsunsports10.xyz/",SSPORT 1 30NOV
+https://andro.evrenesoglu243.click/checklist/androstreamlivess1.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Template" referer="https://mahsunsports10.xyz/",SSPORT 2 30NOV
+https://andro.evrenesoglu243.click/checklist/androstreamlivess2.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" referer="https://canlimacizlejustin.online/",SSPORT 1 30NOV
+https://340.zirvedesin251.lol/ss/mono.m3u8
+#EXTINF:-1 group-title="bölüm-0" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" referer="https://canlimacizlejustin.online/",SSPORT 2 30NOV
+https://340.zirvedesin251.lol/ss2/mono.m3u8
+
+
 #EXTINF:-1 group-title="bölüm-1" user-agent="None" referer="https://mahsunsports10.xyz/",BEIN 1
 https://andro.evrenesoglu243.click/checklist/androstreamlivebs1.m3u8
 #EXTINF:-1 group-title="bölüm-1" user-agent="None" referer="https://mahsunsports10.xyz/",BEIN 2
